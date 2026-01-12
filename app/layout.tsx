@@ -27,9 +27,9 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: "v0 App",
-  description: "Created with v0",
-  generator: "v0.app",
+  title: "雪球",
+  description: "雪球社区",
+  generator: "xueqiu.live",
 }
 
 export default function RootLayout({
@@ -39,6 +39,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${instrumentSerif.variable} antialiased`}>
+      <head>
+        {/* Favicon settings */}
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+        {/* theme-color */}
+        <meta name="theme-color" content="#000000" />
+      </head>
       <body className={`font-sans ${inter.variable} ${jetBrainsMono.variable}`}>
         <Suspense fallback={null}>{children}</Suspense>
         <Analytics />
